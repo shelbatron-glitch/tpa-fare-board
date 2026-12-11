@@ -1,6 +1,6 @@
 {
- "last_checked": "2026-12-08T02:16:38.069147+00:00",
- "last_success": "2026-12-08T02:16:38.069147+00:00",
+ "last_checked": "2026-12-11T05:58:14.095387+00:00",
+ "last_success": "2026-12-11T05:58:14.095387+00:00",
  "status": "ok",
  "origin": "TPA",
  "passengers": 2,
@@ -24,14 +24,15 @@
    "total": 340,
    "per_person": 170,
    "is_deal": false,
-   "depart": "2027-01-07",
-   "return": "2027-01-10",
-   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+CHI+on+2027-01-07+returning+2027-01-10+for+2+passengers",
+   "depart": "2027-01-21",
+   "return": "2027-01-24",
+   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+CHI+on+2027-01-21+returning+2027-01-24+for+2+passengers",
    "history": [
     170,
     170,
     151,
     151,
+    170,
     170
    ]
   },
@@ -49,10 +50,11 @@
    "total": 693,
    "per_person": 346,
    "is_deal": false,
-   "depart": "2027-01-07",
-   "return": "2027-01-10",
-   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+CHA+on+2027-01-07+returning+2027-01-10+for+2+passengers",
+   "depart": "2027-01-21",
+   "return": "2027-01-24",
+   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+CHA+on+2027-01-21+returning+2027-01-24+for+2+passengers",
    "history": [
+    346,
     346,
     346,
     346,
@@ -71,18 +73,19 @@
    "max_layover": 4,
    "requested_by": "",
    "dates_checked": 16,
-   "total": 100,
-   "per_person": 50,
+   "total": 97,
+   "per_person": 48,
    "is_deal": true,
-   "depart": "2027-01-07",
-   "return": "2027-01-10",
-   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+RDU+on+2027-01-07+returning+2027-01-10+for+2+passengers",
+   "depart": "2027-01-21",
+   "return": "2027-01-24",
+   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+RDU+on+2027-01-21+returning+2027-01-24+for+2+passengers",
    "history": [
     74,
     68,
     68,
     188,
-    50
+    50,
+    48
    ]
   },
   {
@@ -107,6 +110,7 @@
     128,
     230,
     143,
+    128,
     128
    ]
   },
@@ -131,6 +135,7 @@
     178,
     178,
     178,
+    236,
     236,
     236
    ]
@@ -157,6 +162,7 @@
     149,
     132,
     150,
+    125,
     125
    ]
   },
@@ -171,18 +177,19 @@
    "max_layover": 4,
    "requested_by": "",
    "dates_checked": 16,
-   "total": 774,
-   "per_person": 387,
+   "total": 594,
+   "per_person": 297,
    "is_deal": false,
-   "depart": "2027-01-07",
-   "return": "2027-01-10",
-   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+SEA+on+2027-01-07+returning+2027-01-10+for+2+passengers",
+   "depart": "2027-01-21",
+   "return": "2027-01-24",
+   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+SEA+on+2027-01-21+returning+2027-01-24+for+2+passengers",
    "history": [
     317,
     387,
     297,
     387,
-    387
+    387,
+    297
    ]
   },
   {
@@ -207,6 +214,7 @@
     329,
     329,
     339,
+    309,
     309
    ]
   },
@@ -232,6 +240,7 @@
     251,
     236,
     276,
+    251,
     251
    ]
   },
@@ -246,18 +255,19 @@
    "max_layover": 4,
    "requested_by": "",
    "dates_checked": 16,
-   "total": 422,
-   "per_person": 211,
+   "total": 439,
+   "per_person": 219,
    "is_deal": false,
-   "depart": "2027-02-11",
-   "return": "2027-02-14",
-   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+LAS+on+2027-02-11+returning+2027-02-14+for+2+passengers",
+   "depart": "2027-02-18",
+   "return": "2027-02-21",
+   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+LAS+on+2027-02-18+returning+2027-02-21+for+2+passengers",
    "history": [
     210,
     258,
     190,
     236,
-    211
+    211,
+    219
    ]
   },
   {
@@ -271,8 +281,8 @@
    "max_layover": 4,
    "requested_by": "",
    "dates_checked": 16,
-   "total": 1367,
-   "per_person": 683,
+   "total": 1110,
+   "per_person": 555,
    "is_deal": false,
    "depart": "2027-01-07",
    "return": "2027-01-10",
@@ -281,7 +291,8 @@
     704,
     653,
     647,
-    683
+    683,
+    555
    ]
   },
   {
@@ -295,8 +306,8 @@
    "max_layover": 4,
    "requested_by": "",
    "dates_checked": 16,
-   "total": 849,
-   "per_person": 424,
+   "total": 833,
+   "per_person": 416,
    "is_deal": false,
    "depart": "2027-01-07",
    "return": "2027-01-10",
@@ -306,7 +317,8 @@
     356,
     333,
     424,
-    424
+    424,
+    416
    ]
   },
   {
@@ -331,6 +343,7 @@
     418,
     418,
     418,
+    418,
     418
    ]
   },
@@ -348,10 +361,11 @@
    "total": 909,
    "per_person": 454,
    "is_deal": false,
-   "depart": "2027-03-25",
-   "return": "2027-03-28",
-   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+JAC+on+2027-03-25+returning+2027-03-28+for+2+passengers",
+   "depart": "2027-04-08",
+   "return": "2027-04-11",
+   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+JAC+on+2027-04-08+returning+2027-04-11+for+2+passengers",
    "history": [
+    454,
     454,
     454,
     454,
@@ -370,8 +384,8 @@
    "max_layover": 6,
    "requested_by": "",
    "dates_checked": 16,
-   "total": 1205,
-   "per_person": 602,
+   "total": 1213,
+   "per_person": 606,
    "is_deal": false,
    "depart": "2027-01-21",
    "return": "2027-01-24",
@@ -381,7 +395,8 @@
     676,
     566,
     734,
-    602
+    602,
+    606
    ]
   },
   {
@@ -395,18 +410,19 @@
    "max_layover": 6,
    "requested_by": "",
    "dates_checked": 16,
-   "total": 870,
-   "per_person": 435,
+   "total": 988,
+   "per_person": 494,
    "is_deal": false,
-   "depart": "2027-03-04",
-   "return": "2027-03-07",
-   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+STT+on+2027-03-04+returning+2027-03-07+for+2+passengers",
+   "depart": "2027-01-28",
+   "return": "2027-01-31",
+   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+STT+on+2027-01-28+returning+2027-01-31+for+2+passengers",
    "history": [
     415,
     438,
     438,
     464,
-    435
+    435,
+    494
    ]
   },
   {
@@ -420,8 +436,8 @@
    "max_layover": 6,
    "requested_by": "",
    "dates_checked": 16,
-   "total": 868,
-   "per_person": 434,
+   "total": 893,
+   "per_person": 446,
    "is_deal": false,
    "depart": "2027-06-10",
    "return": "2027-06-13",
@@ -431,7 +447,8 @@
     406,
     566,
     562,
-    434
+    434,
+    446
    ]
   },
   {
@@ -456,6 +473,7 @@
     425,
     456,
     454,
+    423,
     423
    ]
   },
@@ -481,6 +499,7 @@
     481,
     556,
     563,
+    563,
     563
    ]
   },
@@ -495,8 +514,8 @@
    "max_layover": 6,
    "requested_by": "",
    "dates_checked": 16,
-   "total": 1318,
-   "per_person": 659,
+   "total": 1314,
+   "per_person": 657,
    "is_deal": false,
    "depart": "2027-01-21",
    "return": "2027-01-24",
@@ -506,7 +525,8 @@
     537,
     611,
     661,
-    659
+    659,
+    657
    ]
   },
   {
@@ -520,18 +540,19 @@
    "max_layover": 6,
    "requested_by": "",
    "dates_checked": 16,
-   "total": 976,
-   "per_person": 488,
+   "total": 975,
+   "per_person": 487,
    "is_deal": false,
-   "depart": "2027-04-08",
-   "return": "2027-04-11",
-   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+GRU+on+2027-04-08+returning+2027-04-11+for+2+passengers",
+   "depart": "2027-06-03",
+   "return": "2027-06-06",
+   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+GRU+on+2027-06-03+returning+2027-06-06+for+2+passengers",
    "history": [
     487,
     487,
     488,
     488,
-    488
+    488,
+    487
    ]
   },
   {
@@ -545,17 +566,18 @@
    "max_layover": 6,
    "requested_by": "",
    "dates_checked": 16,
-   "total": 890,
-   "per_person": 445,
+   "total": 988,
+   "per_person": 494,
    "is_deal": false,
-   "depart": "2027-01-07",
-   "return": "2027-01-10",
-   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+YYC+on+2027-01-07+returning+2027-01-10+for+2+passengers",
+   "depart": "2027-01-21",
+   "return": "2027-01-24",
+   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+YYC+on+2027-01-21+returning+2027-01-24+for+2+passengers",
    "history": [
     485,
     485,
     421,
-    445
+    445,
+    494
    ]
   },
   {
@@ -569,8 +591,8 @@
    "max_layover": 6,
    "requested_by": "",
    "dates_checked": 16,
-   "total": 1604,
-   "per_person": 802,
+   "total": 1634,
+   "per_person": 817,
    "is_deal": false,
    "depart": "2027-01-21",
    "return": "2027-01-24",
@@ -579,7 +601,8 @@
     803,
     791,
     673,
-    802
+    802,
+    817
    ]
   },
   {
@@ -593,8 +616,8 @@
    "max_layover": 6,
    "requested_by": "",
    "dates_checked": 16,
-   "total": 1461,
-   "per_person": 730,
+   "total": 1462,
+   "per_person": 731,
    "is_deal": false,
    "depart": "2027-01-21",
    "return": "2027-01-24",
@@ -604,7 +627,8 @@
     696,
     692,
     873,
-    730
+    730,
+    731
    ]
   },
   {
@@ -618,8 +642,8 @@
    "max_layover": 6,
    "requested_by": "",
    "dates_checked": 16,
-   "total": 2063,
-   "per_person": 1031,
+   "total": 2064,
+   "per_person": 1032,
    "is_deal": false,
    "depart": "2027-03-04",
    "return": "2027-03-07",
@@ -628,7 +652,8 @@
     1071,
     1033,
     1072,
-    1031
+    1031,
+    1032
    ]
   },
   {
@@ -642,17 +667,18 @@
    "max_layover": 6,
    "requested_by": "",
    "dates_checked": 16,
-   "total": 1641,
-   "per_person": 820,
+   "total": 1614,
+   "per_person": 807,
    "is_deal": false,
-   "depart": "2027-04-08",
-   "return": "2027-04-11",
-   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+MAD+on+2027-04-08+returning+2027-04-11+for+2+passengers",
+   "depart": "2027-03-04",
+   "return": "2027-03-07",
+   "link": "https://www.google.com/travel/flights?q=Flights+from+TPA+to+MAD+on+2027-03-04+returning+2027-03-07+for+2+passengers",
    "history": [
     682,
     625,
     625,
-    820
+    820,
+    807
    ]
   },
   {
@@ -666,8 +692,8 @@
    "max_layover": 6,
    "requested_by": "",
    "dates_checked": 39,
-   "total": 1576,
-   "per_person": 788,
+   "total": 1450,
+   "per_person": 725,
    "is_deal": false,
    "depart": "2027-09-04",
    "return": "",
@@ -677,7 +703,8 @@
     788,
     788,
     809,
-    788
+    788,
+    725
    ]
   }
  ]
